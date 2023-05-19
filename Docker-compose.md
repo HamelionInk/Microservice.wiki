@@ -9,6 +9,8 @@
 
 ![image](https://github.com/HamelionInk/Microservice/assets/48554551/d6355890-f8ac-4190-87e1-7d5fcd3a8c8f)
 
+![image](https://github.com/HamelionInk/Microservice/assets/48554551/552e23bc-d0ea-4c63-a356-64f4b7cc2009)
+
 Команды:
 1. docker-compose up -d - Создает образы приложения и запускает определенные вами службы. Эта команда загружает все необходимые образы, затем развертывает их и запускает контейнер. Параметр -d требует запустить docker в фоновом режиме.
 2. docker-compose logs - Позволяет просмотреть всю информацию о последнем развертывании
