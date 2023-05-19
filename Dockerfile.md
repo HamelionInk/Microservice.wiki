@@ -8,3 +8,11 @@
 8. ADD - Копирует дополнительные файлы в контейнер
 9. ENTRYPOINT - Определяет команду, которая будет выполнятся после установки контейнера
 10. ENV - Определяет переменные окружения
+
+Создание базового Dockerfile: 
+
+![image](https://github.com/HamelionInk/Microservice/assets/48554551/dfb7485a-6c36-4f94-bdf5-63f2ace227a4)
+
+Создание многоступенчатого Dockerfile:
+
+![image](https://github.com/HamelionInk/Microservice/assets/48554551/ebd55d76-b372-4143-8c74-3166b2dad2ee)
