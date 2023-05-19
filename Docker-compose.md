@@ -16,3 +16,5 @@
 4. docker-compose ps - Выведет список всех контейнеров, которые вы развернули в своей системе
 5. docker-compose stop - Останавливает запущенные вами службы. Также останавливает контейнеры
 6. docker-compose down - Останавливает все службы и удаляет все контейнеры
+
+![image](https://github.com/HamelionInk/Microservice/assets/48554551/a8a42c49-bbe8-42eb-b467-5ff0dc9239b8)
