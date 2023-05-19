@@ -9,6 +9,9 @@
 9. ENTRYPOINT - Определяет команду, которая будет выполнятся после установки контейнера
 10. ENV - Определяет переменные окружения
 
+Добавление Maven плагина для docker:
+
+
 Создание базового Dockerfile: 
 
 ![image](https://github.com/HamelionInk/Microservice/assets/48554551/dfb7485a-6c36-4f94-bdf5-63f2ace227a4)
