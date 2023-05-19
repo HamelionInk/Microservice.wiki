@@ -18,8 +18,3 @@
 6. docker-compose down - Останавливает все службы и удаляет все контейнеры
 
 ![image](https://github.com/HamelionInk/Microservice/assets/48554551/a8a42c49-bbe8-42eb-b467-5ff0dc9239b8)
-
-Создание базового Dockerfile: 
-
-![image](https://github.com/HamelionInk/Microservice/assets/48554551/dfb7485a-6c36-4f94-bdf5-63f2ace227a4)
-
