@@ -1,7 +1,7 @@
 Зависимости:
-spring-boot-starter-actuator
-spring-cloud-config-server
-spring-boot-starter-test
+1. spring-boot-starter-actuator
+2. spring-cloud-config-server
+3. spring-boot-starter-test
 
 Настройка bootstrap.yml : 
 
